@@ -81,11 +81,11 @@
       "category": "cash",
       "symbol": "CASH",
       "name": "富邦",
-      "qty": 35220,
+      "qty": 47458,
       "priceSource": "fixed",
       "currency": "TWD",
       "unitPrice": 1,
-      "valueTWD": 31918,
+      "valueTWD": 35220,
       "leverage": 1
     },
     {
@@ -118,5 +118,5 @@
     }
   ],
   "usdRate": 33.118,
-  "updatedAt": "2026-12-16T02:29:27.474Z"
+  "updatedAt": "2026-12-16T02:29:43.353Z"
 }
