@@ -92,13 +92,13 @@
       "symbol": "CASH",
       "name": "新光",
       "category": "cash",
-      "qty": 200389,
+      "qty": 180819,
       "priceSource": "fixed",
       "currency": "TWD",
       "leverage": 1,
       "id": "1782284287533",
       "unitPrice": 1,
-      "valueTWD": 212404
+      "valueTWD": 200389
     }
   ],
   "liabilities": [
@@ -118,5 +118,5 @@
     }
   ],
   "usdRate": 33.118,
-  "updatedAt": "2026-12-16T02:28:22.994Z"
+  "updatedAt": "2026-12-16T02:29:27.474Z"
 }
