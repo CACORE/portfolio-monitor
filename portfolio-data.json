@@ -69,11 +69,11 @@
       "category": "lending",
       "symbol": "USD",
       "name": "美元放貸",
-      "qty": 6673,
+      "qty": 6788,
       "priceSource": "fixed",
       "currency": "USD",
-      "unitPrice": 31.995,
-      "valueTWD": 212210.99685,
+      "unitPrice": 33.118,
+      "valueTWD": 220996.41400000002,
       "leverage": 1
     },
     {
@@ -118,5 +118,5 @@
     }
   ],
   "usdRate": 33.118,
-  "updatedAt": "2026-12-16T02:29:43.353Z"
+  "updatedAt": "2026-12-16T02:30:00.098Z"
 }
