@@ -106,7 +106,7 @@
       "id": "usdt1",
       "symbol": "USDT",
       "name": "OKX借貸",
-      "qty": 6489.53,
+      "qty": 586.09,
       "currency": "USD"
     },
     {
@@ -118,5 +118,5 @@
     }
   ],
   "usdRate": 33.118,
-  "updatedAt": "2026-12-16T02:30:00.098Z"
+  "updatedAt": "2026-12-16T02:30:54.140Z"
 }
