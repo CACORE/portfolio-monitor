@@ -5,11 +5,11 @@
       "category": "tw",
       "symbol": "00631L",
       "name": "元大台灣50正2",
-      "qty": 13557,
+      "qty": 14353,
       "priceSource": "twse",
       "currency": "TWD",
-      "unitPrice": 29.21,
-      "valueTWD": 366381.03,
+      "unitPrice": 21.15,
+      "valueTWD": 286730.55,
       "leverage": 2
     },
     {
@@ -118,5 +118,5 @@
     }
   ],
   "usdRate": 33.118,
-  "updatedAt": "2026-12-16T02:27:43.699Z"
+  "updatedAt": "2026-12-16T02:28:22.994Z"
 }
